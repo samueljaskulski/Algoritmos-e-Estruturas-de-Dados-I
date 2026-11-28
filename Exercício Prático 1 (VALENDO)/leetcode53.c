@@ -98,7 +98,7 @@ maxSubArray
 */
 int maxSubArray( int *nums, int numsSize ) {
 	int msoma = nums[0];
-	int temp = nums[0];;
+	int temp = nums[0];
 	int aux;
 	for(int i=1; i<numsSize; i++){
 		
